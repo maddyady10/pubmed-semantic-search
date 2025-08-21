@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.dll
+
+# Virtual environments
+.env
+.venv/
+venv/
+pubmed_env/
+
+# Caches
+.cache/
+.mypy_cache/
+.pytest_cache/
+.streamlit/
+
+# Data/artifacts (not tracked)
+*.csv
+*.tsv
+*.parquet
+*.xlsx
+downloads/
+data/
+outputs/
+models/
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
