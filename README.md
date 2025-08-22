@@ -30,14 +30,7 @@ Choose the embedding model in the sidebar. Supported:
 - sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2
 - pritamdeka/BioBERT-mnli-snli-scinli-scitail-mednli-stsb
 
-## Repo Hygiene
-This repo is configured to stay lean:
-- `.gitignore` excludes virtual envs (`.venv/`, `venv/`, `pubmed_env/`, `.env`), caches, logs, and generated files (CSV, parquet, Excel, downloads/, data/, outputs/, models/).
-- Do not commit API keys or environment files. Set any secrets locally via your shell or `.env` (ignored).
 
-## Publish to GitHub
-```bash
-git init
 git add .
 git commit -m "Initial commit: PubMed Semantic Search"
 git branch -M main
